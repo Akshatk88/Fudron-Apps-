@@ -36,12 +36,11 @@ key.properties*
 
 # Editors and OS
 .idea/
-.vscode/
 *.iml
 .DS_Store
 Thumbs.db
 
 # Environment and logs
-.env
-.env.*
 *.log
+config.bat
+node_modules
