@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <!-- Fudron red: tints the white notification icon in the shade. -->
+    <color name="notification_accent">#CD1818</color>
+</resources>

@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "94415701679",
+    "project_id": "fudron-4cf94",
+    "storage_bucket": "fudron-4cf94.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94415701679:android:3bb24f735ec01f6eb9f65a",
+        "android_client_info": {
+          "package_name": "com.delivery.fudron"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX7ZboJcFIBthWSswhFAvHVxu2Q19Dc60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94415701679:android:44f1fa34a6940502b9f65a",
+        "android_client_info": {
+          "package_name": "com.user.fudron"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX7ZboJcFIBthWSswhFAvHVxu2Q19Dc60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94415701679:android:0c4f1e7e95077762b9f65a",
+        "android_client_info": {
+          "package_name": "com.vendor.fudron"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX7ZboJcFIBthWSswhFAvHVxu2Q19Dc60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

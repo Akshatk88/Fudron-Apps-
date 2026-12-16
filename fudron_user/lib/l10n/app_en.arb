@@ -1,0 +1,1895 @@
+{
+  "appName": "Fudron",
+  "exitMessage": "Hello {user}",
+  "home": "Home",
+  "search": "Search",
+  "cart": "Cart",
+  "orders": "Orders",
+  "profile": "Profile",
+  "add": "ADD",
+  "addToCart": "Add to Cart",
+  "addItems": "Add Items",
+  "viewCart": "View Cart",
+  "checkout": "Checkout",
+  "placeOrder": "Place Order",
+  "proceedToPayment": "Proceed to Payment",
+  "totalPaid": "Total Paid",
+  "billDetails": "Bill Details",
+  "itemTotal": "Item Total",
+  "deliveryFee": "Delivery Fee",
+  "platformFee": "Platform Fee",
+  "taxesAndCharges": "GST / Taxes",
+  "discount": "Discount",
+  "couponDiscount": "Coupon Discount",
+  "walletDiscount": "Wallet Discount",
+  "packingCharges": "Packing Charges",
+  "tip": "Tip",
+  "ratings": "Ratings",
+  "prepTime": "Prep Time",
+  "calories": "Calories",
+  "orderPlaced": "Order placed!",
+  "orderConfirmed": "Order confirmed!",
+  "trackOrder": "Track Order",
+  "continueShopping": "Continue Shopping",
+  "reorderItems": "Reorder these items",
+  "deliveryAddress": "Delivering to",
+  "cookingRequests": "Cooking requests",
+  "replaceCart": "Replace Cart?",
+  "store99": "99 Store",
+  "loginTitleNewUser": "Complete your Profile",
+  "loginTitleExisting": "Enter your phone number",
+  "loginSubtitleNewUser": "Enter your name to register your account with +91 {phone}",
+  "loginSubtitleExisting": "We will send a 4-digit verification code to verify your phone number.",
+  "fullNameHint": "Full Name (Required)",
+  "emailHintOptional": "Email Address (Optional)",
+  "alreadyRegistered": "Already registered? ",
+  "newToFudron": "New to Fudron? ",
+  "signIn": "Sign In",
+  "createAccount": "Create Account",
+  "continueAndSendOtp": "Continue & Send OTP",
+  "continueLabel": "Continue",
+  "agreeToTermsPrefix": "By continuing, you agree to our ",
+  "termsOfService": "Terms of Service",
+  "privacyPolicy": "Privacy Policy",
+  "orDivider": "OR",
+  "continueAsGuest": "Continue as Guest",
+  "language": "Language",
+  "english": "English",
+  "hindi": "Hindi",
+  "restaurantsNearYou": "RESTAURANTS NEAR YOU",
+  "popularBrands": "POPULAR BRANDS",
+  "restaurantsDeliveringToYou": "{count} RESTAURANTS DELIVERING TO YOU",
+  "searchHint": "Search for 'Pizza', 'Burger', 'Fries'...",
+  "viewAll": "View All",
+  "pillTrending": "Trending",
+  "pillNow": "Now",
+  "pillStore": "Store",
+  "pillBuy1Get1": "Buy 1 Get 1",
+  "pillFree": "Free",
+  "pillFreeCaps": "FREE",
+  "pillDelivery": "Delivery",
+  "pillPureVeg": "Pure Veg",
+  "pillNearYou": "Near You",
+  "myCart": "My Cart",
+  "savedAddresses": "Saved Addresses",
+  "wallet": "Wallet",
+  "coupons": "Coupons",
+  "favorites": "Favorites",
+  "myOrders": "My Orders",
+  "logout": "Logout",
+  "selectPaymentMethod": "Select Payment Method",
+  "totalPayableAmount": "Total Payable Amount: {amount}",
+  "onlinePayment": "Online Payment (UPI, Cards, NetBanking)",
+  "cashOnDelivery": "Cash on Delivery (COD)",
+  "fudronWallet": "Fudron Wallet",
+  "change": "Change",
+  "activeOrders": "Active Orders",
+  "pastOrders": "Past Orders",
+  "profileSubtitle": "Manage your account, orders & preferences",
+  "guestUser": "Guest User",
+  "loginPromptOrders": "Log in to unlock orders, addresses & rewards",
+  "loginPromptDetails": "Sign in to access your orders, saved addresses & profile details.",
+  "loginSignUp": "LOG IN / SIGN UP",
+  "notificationsAndAlerts": "Notifications & Alerts",
+  "pushAlertsSubtitle": "Push alerts & promo settings",
+  "vegMode": "Veg Mode",
+  "vegModeSubtitle": "Show only vegetarian food items",
+  "appearanceSettings": "Appearance Settings",
+  "themeMode": "Theme: {mode} mode",
+  "appTheme": "App Theme",
+  "favoritesSubtitle": "Your favorite restaurants & dishes",
+  "viewAllOrders": "View All Orders",
+  "upcoming": "Upcoming",
+  "completed": "Completed",
+  "cancelled": "Cancelled",
+  "refunds": "Refunds",
+  "referAndEarn": "Refer & Earn",
+  "helpAndSupport": "Help & Support",
+  "helpSupportSubtitle": "FAQs, orders, refunds & support",
+  "rateApp": "Rate App",
+  "rateAppSubtitle": "Rate us on the app store",
+  "shareApp": "Share App",
+  "shareAppSubtitle": "Share Fudron food delivery app with friends",
+  "logOut": "Log Out",
+  "logOutConfirm": "Are you sure you want to log out of your account?",
+  "loggedOutSuccess": "Logged out successfully",
+  "cancelLabel": "Cancel",
+  "deleteAccount": "Delete Account",
+  "editProfile": "Edit Profile",
+  "logInToAccount": "Log In to Account",
+  "unlocksAfterOrders": "Unlocks after 3 orders",
+  "viewBalance": "View Balance",
+  "emptyCart": "Your cart is empty",
+  "noRestaurantsFound": "No restaurants found",
+  "somethingWentWrong": "Something went wrong",
+  "pleaseSelectAddress": "Please select an address",
+  "confirm": "Confirm",
+  "retry": "Retry",
+  "save": "Save",
+  "activeCoupons": "{count} Active",
+  "payLaterDue": "Due: {amount}",
+  "payLaterAvailable": "Available: {amount}",
+  "payLater": "Pay Later",
+  "clearDueToUseAgain": "Clear your {amount} due to use this again",
+  "availableCreditPayNextTime": "Available credit: {amount} · pay next time",
+  "paySecurelyRazorpay": "Pay securely via Razorpay payment gateway",
+  "payInCashOnDelivery": "Pay in cash when your food is delivered",
+  "grandTotal": "Grand Total",
+  "addMoney": "Add Money",
+  "inclTaxes": "Incl. taxes",
+  "gstLabel": "GST",
+  "taxesLabel": "Taxes",
+  "couldNotCalculateBill": "Could not calculate bill. Please try again.",
+  "addDeliveryAddressToProceed": "Add a delivery address to place your order.",
+  "pleaseSelectDeliveryAddress": "Please select a delivery address to proceed.",
+  "couldNotLoadAddress": "Could not load your saved address. Check your connection and try again.",
+  "insufficientWalletBalance": "Insufficient wallet balance ({balance}). Need {needed}.",
+  "cookingRequestHint": "e.g. Make it less spicy, no onions...",
+  "saveRequest": "Save Request",
+  "editRequest": "Edit request",
+  "cookingRequest": "Cooking request",
+  "cartEmptySubtitle": "Looks like you haven't added anything\nto your cart yet.",
+  "startShopping": "Start Shopping",
+  "explorePopularCategories": "Explore popular categories",
+  "categoryMeals": "Meals",
+  "categoryPizza": "Pizza",
+  "categoryDesserts": "Desserts",
+  "categoryBeverages": "Beverages",
+  "exclusiveOffers": "Exclusive offers!",
+  "exclusiveOffersSubtitle": "Grab the best deals and save more.",
+  "activeOrdersCount": "Active Orders ({count})",
+  "pastOrdersCount": "Past Orders ({count})",
+  "notificationsSubtitle": "Open notification settings",
+  "savedCount": "{count} Saved",
+  "@savedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "appearanceThemeMode": "Theme: {mode} mode",
+  "@appearanceThemeMode": {
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "helpSupport": "Help & Support",
+  "cancel": "Cancel",
+  "pickBrandColor": "Pick your favorite brand color",
+  "selectLanguage": "Select Language",
+  "deleteAccountConfirm": "This will permanently delete your account and all data. This cannot be undone.",
+  "logOutMessage": "Are you sure you want to log out of your account?",
+  "deleteAccountMessage": "This permanently deletes your account, orders, addresses, wallet balance and saved data. This cannot be undone.",
+  "typeDeleteToConfirm": "Type DELETE to confirm",
+  "required": "REQUIRED",
+  "optional": "OPTIONAL",
+  "chooseSize": "Choose Size",
+  "selectOneOption": "Select 1 option",
+  "includedLabel": "Included",
+  "addExtras": "Add Extras",
+  "selectAnyYouLike": "Select any that you like",
+  "addToCartAmount": "Add to Cart • {amount}",
+  "@addToCartAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "updateCartAmount": "Update Cart • {amount}",
+  "@updateCartAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersSubtitle": "Track, view and reorder your food",
+  "orderIdLabel": "Order ID: {id}",
+  "@orderIdLabel": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "reorder": "REORDER",
+  "trackOrderUpper": "TRACK ORDER",
+  "orderedAtLabel": "Ordered: {time}",
+  "@orderedAtLabel": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "billTotalLabel": "Bill Total: ",
+  "statusDelivered": "Delivered",
+  "cancelledByRestaurant": "Cancelled by restaurant",
+  "cancelledByYou": "Cancelled by you",
+  "onTheWay": "On the Way",
+  "filterAll": "All",
+  "filterDelivered": "Delivered",
+  "filterCancelled": "Cancelled",
+  "itemCountPlural": "{count, plural, =1{1 item} other{{count} items}}",
+  "@itemCountPlural": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errSomethingWentWrongTryAgain": "Something went wrong. Please try again.",
+  "errNoInternetConnection": "No internet connection.",
+  "errRequestTimedOut": "The request timed out. Please try again.",
+  "errSessionExpired": "Session expired. Please log in again.",
+  "errCheckDetailsTryAgain": "Please check the details and try again.",
+  "errTooManyAttempts": "Too many attempts. Please wait a moment and try again.",
+  "errNotFound": "Not found.",
+  "errSecureConnectionFailed": "Secure connection failed.",
+  "errRequestCancelled": "Request cancelled.",
+  "errTooManyRequests": "Too many requests, please try again in a moment.",
+  "validationInvalidEmail": "Please enter a valid email address",
+  "validationDidYouMeanDomain": "Did you mean {domain}? Please check your email address",
+  "@validationDidYouMeanDomain": {
+    "placeholders": {
+      "domain": {
+        "type": "String"
+      }
+    }
+  },
+  "validationInvalidPhone": "Please enter a valid 10-digit mobile number",
+  "validationInvalidPincode": "Please enter a valid 6-digit pincode",
+  "validationEnterFullName": "Please enter your full name",
+  "validationNameLettersOnly": "Name can only contain letters and spaces",
+  "authLoginSuccessful": "Login successful",
+  "authLoggedOut": "Logged out",
+  "profileNothingToUpdate": "Nothing to update",
+  "profileUpdated": "Profile updated",
+  "accountDeleted": "Account deleted",
+  "orderRefunded": "Refunded",
+  "orderRefundInProgress": "Refund in progress",
+  "orderRefundFailed": "Refund failed",
+  "orderConfirmingAnyMoment": "Confirming any moment now",
+  "orderConfirmingWithinSecs": "Confirming within {secs}s",
+  "@orderConfirmingWithinSecs": {
+    "placeholders": {
+      "secs": {
+        "type": "int"
+      }
+    }
+  },
+  "orderUsuallyConfirmedWithin": "Usually confirmed within {mins}m {secs}s",
+  "@orderUsuallyConfirmedWithin": {
+    "placeholders": {
+      "mins": {
+        "type": "int"
+      },
+      "secs": {
+        "type": "int"
+      }
+    }
+  },
+  "orderStatusAwaitingPayment": "Awaiting payment",
+  "orderStatusOrderPlaced": "Order placed",
+  "orderStatusScheduled": "Scheduled",
+  "orderStatusConfirmed": "Confirmed",
+  "orderStatusPreparing": "Preparing your food",
+  "orderStatusReadyForPickup": "Ready for pickup",
+  "orderStatusRiderAtRestaurant": "Rider at restaurant",
+  "orderStatusOnTheWay": "On the way",
+  "orderStatusRiderArrived": "Rider has arrived",
+  "orderStageOrderConfirmed": "Order confirmed",
+  "orderStageFoodReady": "Food is ready",
+  "orderStagePickedUp": "Order picked up",
+  "orderStageArrivingAtDoor": "Arriving at your door",
+  "orderEtaArrivingSoon": "Arriving soon",
+  "orderEtaArrivingInMins": "{mins, plural, =1{Arriving in 1 min} other{Arriving in {mins} mins}}",
+  "@orderEtaArrivingInMins": {
+    "placeholders": {
+      "mins": {
+        "type": "int"
+      }
+    }
+  },
+  "orderEtaRiderReachingRestaurantInMins": "{mins, plural, =1{Rider reaching restaurant in 1 min} other{Rider reaching restaurant in {mins} mins}}",
+  "@orderEtaRiderReachingRestaurantInMins": {
+    "placeholders": {
+      "mins": {
+        "type": "int"
+      }
+    }
+  },
+  "orderEtaCalculating": "Calculating...",
+  "orderEtaMinsShort": "{mins, plural, =1{1 min} other{{mins} mins}}",
+  "@orderEtaMinsShort": {
+    "placeholders": {
+      "mins": {
+        "type": "int"
+      }
+    }
+  },
+  "orderDistanceKmAway": "{km} km away",
+  "@orderDistanceKmAway": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "restaurantCurrentlyClosed": "Currently closed",
+  "restaurantClosedOpensAt": "Currently closed · Opens at {time}",
+  "@restaurantClosedOpensAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "restaurantTagFreeDelivery": "Free Delivery",
+  "chatStatusClosed": "Closed",
+  "chatStatusInProgress": "In Progress",
+  "chatStatusOpen": "Open",
+  "searchTypeRestaurant": "Restaurant",
+  "searchTypeDish": "Dish",
+  "searchTypeCategory": "Category",
+  "searchTypeBrand": "Brand",
+  "searchTypeStore99Meal": "₹99 Meal",
+  "walletCashbackBanner": "Get {value} cashback up to {maxCashback} on orders above {minOrder}",
+  "@walletCashbackBanner": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "maxCashback": {
+        "type": "String"
+      },
+      "minOrder": {
+        "type": "String"
+      }
+    }
+  },
+  "referralFriendFallback": "Friend",
+  "menuCategoryRecommended": "Recommended",
+  "menuCategoryOther": "Other",
+  "shareProductFromRestaurant": "Check out \"{product}\" from {restaurant} on Fudron!",
+  "@shareProductFromRestaurant": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      },
+      "restaurant": {
+        "type": "String"
+      }
+    }
+  },
+  "shareProduct": "Check out \"{product}\" on Fudron!",
+  "@shareProduct": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "shareRestaurant": "Check out {restaurant} on Fudron!",
+  "@shareRestaurant": {
+    "placeholders": {
+      "restaurant": {
+        "type": "String"
+      }
+    }
+  },
+  "shareOrderNowOnFudron": "Order now on Fudron:",
+  "locationServicesOff": "Location services (GPS) are turned off. Please turn on location services and try again.",
+  "locationPermissionDenied": "Location permission was denied.",
+  "locationPermissionPermanentlyDenied": "Location permission is permanently denied. Please enable it in app settings.",
+  "locationCouldNotObtain": "Could not obtain current location. Please make sure GPS is active.",
+  "notifOrderUpdateTitle": "Order Update",
+  "notifChannelHighImportanceName": "High Importance Notifications",
+  "notifChannelHighImportanceDescription": "This channel is used for order status push notifications.",
+  "notifChannelOrderUpdatesName": "Order updates",
+  "notifChannelOrderUpdatesDescription": "Order confirmed, cancelled and delivery updates.",
+  "notifDisabledTitle": "Notifications Disabled",
+  "notifDisabledMessage": "Notifications are required to receive real-time updates about your food orders (Order Accepted, Out for Delivery, Delivered, etc.). Please enable notifications in App Settings.",
+  "notifLater": "Later",
+  "notifOpenSettings": "Open Settings",
+  "paymentOnlineUnavailable": "Online payment is not available right now. Your order was not charged.",
+  "paymentDescriptionOrder": "Order payment",
+  "paymentTopUpUnavailable": "Wallet top-up is unavailable right now.",
+  "paymentDescriptionWalletTopUp": "Wallet top-up",
+  "paymentDescriptionPayLaterRepayment": "Pay Later repayment",
+  "paymentCouldNotOpen": "Could not open the payment screen.",
+  "paymentPayLaterDueCleared": "Pay Later due cleared.",
+  "paymentWalletToppedUp": "Wallet topped up successfully.",
+  "paymentMissingOrderReference": "Missing order reference.",
+  "paymentSuccessful": "Payment successful.",
+  "paymentConfirming": "We are confirming your payment. This can take a moment.",
+  "paymentCancelled": "Payment cancelled.",
+  "paymentFailed": "Payment failed.",
+  "paymentCompletingInWalletApp": "Completing payment in your wallet app.",
+  "speechMicPermissionDenied": "Microphone permission denied. Please enable it in device Settings.",
+  "speechUnavailable": "Voice recognition unavailable on this device/browser.",
+  "speechUnableToStart": "Unable to start speech recognition: {error}",
+  "@speechUnableToStart": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutUs": "About Us",
+  "aboutWhyChooseFudron": "Why Choose Fudron?",
+  "aboutVersion": "Version {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutTagline": "Fastest Food Delivery",
+  "commonClose": "Close",
+  "aboutFoodAndDrink": "Food & Drink",
+  "aboutHeadlineLine1": "Good Food. Great Moments.\n",
+  "aboutHeadlineLine2": "Delivered to You.",
+  "aboutDescription": "Fudron is your trusted food delivery platform, connecting you with the best restaurants, cafés and food partners. Fresh meals, quick delivery and delightful experiences – all at your fingertips.",
+  "aboutStatFast": "Fast",
+  "aboutStatDelivery": "Delivery",
+  "aboutStatSecure": "Secure",
+  "aboutStatPayments": "Payments",
+  "aboutStatBest": "Best",
+  "aboutStatOffers": "Offers",
+  "aboutOurMission": "Our Mission",
+  "aboutMissionText": "To make food ordering effortless by delivering quality meals quickly, safely and affordably through smart technology and excellent service.",
+  "aboutOurVision": "Our Vision",
+  "aboutVisionText": "To become the most trusted Food & Drink platform, connecting millions of customers with the best local restaurants and creating memorable food experiences.",
+  "aboutFeatureVarietyTitle": "Wide Variety",
+  "aboutFeatureVarietyDesc": "Explore diverse restaurants and cuisines.",
+  "aboutFeatureFastTitle": "Fast Delivery",
+  "aboutFeatureFastDesc": "Quick and reliable delivery at your doorstep.",
+  "aboutFeatureTrackingTitle": "Live Tracking",
+  "aboutFeatureTrackingDesc": "Track your order in real-time.",
+  "aboutFeaturePaymentsTitle": "Secure Payments",
+  "aboutFeaturePaymentsDesc": "Multiple secure payment options.",
+  "aboutFeatureOffersTitle": "Exciting Offers",
+  "aboutFeatureOffersDesc": "Enjoy exclusive deals and discounts.",
+  "aboutFeatureEasyTitle": "Easy to Use",
+  "aboutFeatureEasyDesc": "Simple, smooth and modern experience.",
+  "aboutCompanyName": "Company Name",
+  "aboutCategory": "Category",
+  "aboutWebsite": "Website",
+  "aboutEmail": "Email",
+  "aboutCustomerSupport": "Customer Support",
+  "aboutThankYouTitle": "Thank you for being a part of Fudron!",
+  "aboutThankYouSubtitle": "We are grateful for your trust and support.",
+  "addressLocationServicesDisabled": "Location Services Disabled",
+  "addressTurnOnGps": "Please turn on GPS location services on your device.",
+  "addressLocationPermissionNeeded": "Location Permission Needed",
+  "addressLocationPermanentlyDenied": "Location access is permanently denied. Please enable location permissions in App Settings.",
+  "addressCouldNotDetectLocation": "Could not detect current location. Please try again.",
+  "addressLocationDetectedFilled": "Current location detected and filled successfully!",
+  "commonOpenSettings": "Open Settings",
+  "addressEnterCity": "Please enter your city",
+  "addressEnterState": "Please enter your state",
+  "addressCouldNotSave": "Could not save address. Please try again.",
+  "addressReceiverDetails": "Receiver Details",
+  "addressUseMyAccountDetails": "Use my account details",
+  "addressLocationDetails": "Location Details",
+  "addressBuildingHint": "Building / Floor / Flat *",
+  "addressStreetHint": "Street / Landmark",
+  "addressAreaHint": "Area / Locality *",
+  "addressDetecting": "Detecting",
+  "addressGpsFix": "GPS Fix",
+  "addressCityHint": "City",
+  "addressStateHint": "State",
+  "addressPincodeHint": "Pincode",
+  "addressSaveAsHint": "Save address as *",
+  "addressDeliveryInstructionsOptional": "Delivery Instructions (optional)",
+  "addressSearchHint": "Search for area, street or landmark",
+  "addressFindingAddress": "Finding address...",
+  "addressMoveMapToSetLocation": "Move map to set location",
+  "addressUseCurrentLocation": "Use Current Location",
+  "addressDetectingGps": "Detecting your GPS position & reverse geocoding...",
+  "addressGpsCoordinatesDetected": "GPS coordinates detected: {lat}, {lng}",
+  "@addressGpsCoordinatesDetected": {
+    "placeholders": {
+      "lat": {
+        "type": "String"
+      },
+      "lng": {
+        "type": "String"
+      }
+    }
+  },
+  "addressTapToDetect": "Tap to automatically detect & fill address via GPS",
+  "addressPresetAvoidBell": "Avoid ringing bell",
+  "addressPresetLeaveAtDoor": "Leave at door",
+  "addressPresetCallOnArrival": "Call upon arrival",
+  "addressPresetBewarePets": "Beware of pets",
+  "addressQuickSuggestions": "Quick Suggestions:",
+  "addressInstructionsHint": "Add directions to reach location, landmark, gate code...",
+  "addressSaveAddress": "Save Address",
+  "addressTypeHome": "Home",
+  "addressTypeOffice": "Office",
+  "addressTypeOther": "Other",
+  "addressCouldNotSwitch": "Couldn't switch address. Please try again.",
+  "authCouldNotSendOtp": "Could not send OTP. Please try again.",
+  "authTrustSecureTitle": "100% Secure",
+  "authTrustSecureSubtitle": "Your data is safe\nwith us",
+  "authTrustQuickTitle": "Quick & Easy",
+  "authTrustQuickSubtitle": "Get started in\njust seconds",
+  "authTrustLovedTitle": "Loved by Millions",
+  "authTrustLovedSubtitle": "Trusted by food\nlovers like you",
+  "authEnterMobileHint": "Enter 10-digit mobile number",
+  "authEnter4DigitCode": "Please enter the 4-digit code",
+  "authInvalidOtp": "Invalid OTP. Please try again.",
+  "authCouldNotResendOtp": "Could not resend OTP.",
+  "authNewOtpSent": "New OTP code sent to +91 {phone}",
+  "@authNewOtpSent": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "authVerifyOtpTitle": "Verify OTP 🔒",
+  "authEnterCodeSentTo": "Enter the 4-digit code sent to +91 {phone}",
+  "@authEnterCodeSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "authVerifyAndContinue": "Verify & Continue",
+  "authDidntReceiveOtp": "Didn't receive OTP? ",
+  "authSending": "Sending…",
+  "authResendIn": "Resend in {seconds}s",
+  "@authResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authResendOtp": "Resend OTP",
+  "authCouldNotSaveDetails": "Could not save your details.",
+  "authAlmostThere": "Almost there!",
+  "authTellUsName": "Tell us what to call you so we can personalise your orders.",
+  "authFullName": "Full Name",
+  "authFullNameHint": "e.g. Rahul",
+  "authEmail": "Email",
+  "authEmailHint": "Optional — for order receipts",
+  "chatTyping": "typing…",
+  "chatNewMessages": "New Messages",
+  "chatSayHello": "Say hello 👋",
+  "chatMessageHint": "Message...",
+  "chatCouldNotLoad": "Could not load messages. Pull down to retry.",
+  "chatCouldNotSend": "Could not send. Check your connection and try again.",
+  "checkoutItemMissingRestaurant": "This item is missing its restaurant. Please re-add it to the cart.",
+  "checkoutCouldNotCalculateBill": "Could not calculate your bill.",
+  "checkoutCartEmpty": "Your cart is empty.",
+  "checkoutBillNotReady": "Bill not ready. Please try again.",
+  "checkoutPricesChanged": "Item prices changed. Please review before ordering.",
+  "checkoutCouldNotPlaceOrder": "Could not place your order. Please try again.",
+  "checkoutOrderPlacedCod": "Order placed with Cash on Delivery 🎉",
+  "checkoutOrderPaidWallet": "Order paid successfully using Fudron Wallet 🎉",
+  "commonInvalidWebUrl": "Invalid web page URL",
+  "commonCouldNotLaunchBrowser": "Could not launch external browser.",
+  "commonReload": "Reload",
+  "commonOpenInBrowser": "Open in Browser",
+  "commonFailedToLoadPage": "Failed to load page",
+  "commonCheckInternet": "Please check your internet connection and try again.",
+  "commonTryAgain": "Try Again",
+  "commonExitFudron": "Exit Fudron?",
+  "commonExitConfirm": "Are you sure you want to exit the app?",
+  "commonExit": "Exit",
+  "commonReadLess": "Read less",
+  "commonReadMore": "Read more",
+  "commonNoInternet": "No internet connection",
+  "commonClosedCaps": "CLOSED",
+  "commonClosed": "Closed",
+  "favoritesRestaurantsTab": "Restaurants ({count})",
+  "@favoritesRestaurantsTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "favoritesDishesTab": "Dishes ({count})",
+  "@favoritesDishesTab": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "favoritesNoRestaurants": "No favorite restaurants",
+  "favoritesNoRestaurantsSubtitle": "Tap the heart on any restaurant to save it here for quick access later.",
+  "favoritesNoDishes": "No favorite dishes",
+  "favoritesNoDishesSubtitle": "Tap the heart on any food item to save it here for fast ordering.",
+  "favoritesTitle": "Favorites",
+  "favoritesYourSaved": "Your saved favorites",
+  "favoritesQuickReorders": "Quick re-orders made easy",
+  "favoritesEverythingYouLove": "Everything you love, all in one place.",
+  "locationAllowAccess": "Allow location access",
+  "locationTapToSeeNearby": "Tap to see restaurants near you",
+  "locationOffForFudron": "Location is off for Fudron",
+  "locationTapToOpenSettings": "Tap to open settings",
+  "locationTurnOn": "Turn on location",
+  "locationTapToOpenLocationSettings": "Tap to open location settings",
+  "locationCouldNotFindYou": "Couldn't find you",
+  "locationTapToTryAgain": "Tap to try again",
+  "locationLocatingYou": "Locating you…",
+  "locationFetchingCurrent": "Fetching your current location",
+  "locationCurrentLocation": "Current location",
+  "locationYourCurrentLocation": "Your current location",
+  "addressSelectDeliveryAddress": "Select delivery address",
+  "addressUseCurrentLocationLower": "Use current location",
+  "addressSavedAddressesCaps": "SAVED ADDRESSES",
+  "addressNoSavedAddresses": "You have no saved addresses yet.",
+  "addressAddNewAddress": "Add new address",
+  "addressNoLongerAvailable": "That address is no longer available.",
+  "commonSomethingWentWrongTryAgain": "Something went wrong. Please try again.",
+  "navSupport": "Support",
+  "navWebView": "Web View",
+  "themeColorFudron": "Fudron Theme",
+  "themeColorOrange": "Orange",
+  "themeColorCoral": "Coral",
+  "themeColorGreen": "Green",
+  "themeColorBlue": "Blue",
+  "themeColorPurple": "Purple",
+  "cartAddAddressToSeeFee": "Add a delivery address to see the delivery fee and place your order",
+  "cartAddCaps": "+ ADD",
+  "cartAddNewAddress": "Add new Address",
+  "cartAddOns": "Add-ons:",
+  "cartAddressDeleted": "\"{title}\" deleted",
+  "@cartAddressDeleted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "cartApplyCaps": "APPLY",
+  "cartApplyCoupon": "Apply Coupon",
+  "cartAvailableBalance": "Available balance: ₹{amount}",
+  "@cartAvailableBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartCancellationPolicyBody": "Please double-check your order and address details.",
+  "cartChangeCaps": "CHANGE",
+  "cartChooseDeliveryAddress": "Choose a delivery address",
+  "cartCodNotAvailable": "Cash on delivery is not available for this order",
+  "cartCodNotAvailableAbove": "Not available for orders above ₹{limit}",
+  "@cartCodNotAvailableAbove": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "cartCompleteYourMeal": "Complete your meal with",
+  "cartCouldNotLoadCoupons": "Couldn't load coupons.",
+  "cartCouldNotUseAddress": "Couldn't use that address. Please try again.",
+  "cartCouponAppliedSaved": "{code} applied · You saved ₹{amount}",
+  "@cartCouponAppliedSaved": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartCouponAppliedToast": "Coupon {code} applied! You saved ₹{amount}",
+  "@cartCouponAppliedToast": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartCouponNotApplicable": "This coupon is not applicable to your order.",
+  "cartCouponRemoved": "Coupon removed",
+  "cartDelete": "Delete",
+  "cartDeleteAddress": "Delete Address",
+  "cartDeleteAddressConfirm": "Are you sure you want to delete \"{title}\"?",
+  "@cartDeleteAddressConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "cartDeleteAddressTooltip": "Delete address",
+  "cartDeliveryAddress": "Delivery Address",
+  "cartEnterCouponCode": "Enter coupon code",
+  "cartFudronWalletAmount": "Fudron Wallet (₹{amount})",
+  "@cartFudronWalletAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartInstant": "INSTANT",
+  "cartLowBalance": "LOW BALANCE",
+  "cartMinOrder": "Min order ₹{amount}",
+  "@cartMinOrder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartNoAddressYet": "No address added yet",
+  "cartNoEligibleCoupon": "No eligible coupon found.",
+  "cartNoSavedAddresses": "No saved addresses yet. Add one to continue.",
+  "cartOnlinePaymentShort": "Online Payment (UPI/Cards)",
+  "cartOrderingPaused": "{closedLabel}. Ordering is paused until it reopens.",
+  "@cartOrderingPaused": {
+    "placeholders": {
+      "closedLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "cartPayWithWallet": "PAY WITH WALLET (₹{amount})",
+  "@cartPayWithWallet": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartPaymentOffersMore": "Payment offers & more",
+  "cartPlaceCodOrder": "PLACE COD ORDER (₹{amount})",
+  "@cartPlaceCodOrder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartProceedToPaymentAmount": "PROCEED TO PAYMENT (₹{amount})",
+  "@cartProceedToPaymentAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartRemoveCaps": "REMOVE",
+  "cartReplaceCartButton": "Replace Cart",
+  "cartReplaceCartMessage": "Your cart contains items from another restaurant.\n\nWould you like to clear your current cart and add items from this restaurant instead?",
+  "cartSelectDeliveryAddress": "Select a delivery address",
+  "cartSelected": "Selected",
+  "cartToPay": "To Pay  ₹{amount}",
+  "@cartToPay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartTryAgainCaps": "TRY AGAIN",
+  "cartVariant": "Variant: {variant}",
+  "@cartVariant": {
+    "placeholders": {
+      "variant": {
+        "type": "String"
+      }
+    }
+  },
+  "homeAdBadge": "AD",
+  "homeAdOpenSemantics": "Ad: open {name}",
+  "@homeAdOpenSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeAdRestaurantFallback": "restaurant",
+  "homeAdd": "Add",
+  "homeAllCuisines": "All Cuisines",
+  "homeChangeAddress": "Change Address",
+  "homeCheckConnectionLocation": "Please check your connection and location settings and try again.",
+  "homeClosed": "Closed",
+  "homeClosedNow": "Closed now",
+  "homeCouldNotLoadMore": "Could not load more.",
+  "homeCouldNotLoadNearby": "Couldn't load nearby restaurants",
+  "homeCouldNotLoadRestaurants": "Could not load restaurants.",
+  "homeDeliveryFeeLower": "₹{amount} delivery",
+  "@homeDeliveryFeeLower": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "homeFindRestaurantsOnMap": "Find Restaurants on Map",
+  "homeFreeDelivery": "Free Delivery",
+  "homeMapCardSubtitle": "Explore nearby restaurants, check distance & order",
+  "homeMealsAt99": "Meals at ₹99",
+  "homeMustTry": "Must Try • ",
+  "homeNearbyRestaurantsCount": "{count, plural, =1{{count} nearby\nrestaurant} other{{count} nearby\nrestaurants}}",
+  "@homeNearbyRestaurantsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewBadge": "New",
+  "homeNoCuisineRestaurantsNearby": "No {cuisine} restaurants nearby right now",
+  "@homeNoCuisineRestaurantsNearby": {
+    "placeholders": {
+      "cuisine": {
+        "type": "String"
+      }
+    }
+  },
+  "homeNoRestaurantLocations": "No restaurant locations available right now",
+  "homeNoRestaurantsNearby": "No restaurants nearby",
+  "homeNoRestaurantsNearbyBody": "We couldn't find any restaurants delivering to your current location. Try changing your delivery address or check back later.",
+  "homeNoRestaurantsNearbyNow": "No restaurants nearby right now",
+  "homeOpenMapView": "Open Map View",
+  "homePopularCuisines": "Popular Cuisines",
+  "homePriceForOne": "₹{amount} for one",
+  "@homePriceForOne": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "homeQuickDeliveryCaps": "QUICK DELIVERY",
+  "homeRefresh": "Refresh",
+  "homeRestaurantsNearYouTitle": "Restaurants near you",
+  "homeTopRestaurants": "Top Restaurants",
+  "homeTryAgain": "Try Again",
+  "homeUnavailable": "Unavailable",
+  "navAccount": "Account",
+  "navOffers": "Offers",
+  "notificationsAllCaughtUp": "You're all caught up! 🎉",
+  "notificationsClearAll": "Clear All",
+  "notificationsCouldNotLoad": "Could not load notifications",
+  "notificationsCouldNotLoadDot": "Could not load notifications.",
+  "notificationsCouldNotLoadMore": "Could not load more.",
+  "notificationsEmptySubtitle": "No notifications at this time. Check back later for updates.",
+  "notificationsHeaderSubtitle": "Stay updated with your orders & offers",
+  "notificationsLoginSubtitle": "Please log in to receive updates on your orders and exclusive offers.",
+  "notificationsLoginTitle": "Login to View Notifications",
+  "notificationsLoginToContinue": "LOG IN TO CONTINUE",
+  "notificationsTitle": "Notifications",
+  "offersCheckBackSoon": "Check back soon for new deals and coupons.",
+  "offersCheckConnection": "Check your connection and try again.",
+  "offersCodeCopied": "Code {code} copied",
+  "@offersCodeCopied": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "offersCopy": "COPY",
+  "offersCouldNotLoad": "Couldn't load offers",
+  "offersFirstOrderOnly": "First order only",
+  "offersMinOrder": "Min order {amount}",
+  "@offersMinOrder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "offersNoneNow": "There are no offers right now",
+  "offersOff": "OFF",
+  "offersTitle": "Offers",
+  "offersTryAgain": "Try again",
+  "offersUpToOff": "Up to {amount} off",
+  "@offersUpToOff": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "offersValidTill": "Valid till {date}",
+  "@offersValidTill": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "searchAdd": "Add",
+  "searchAddedToCart": "Added \"{name}\" to cart!",
+  "@searchAddedToCart": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "searchBadgeDish": "Dish",
+  "searchBadgeRestaurant": "Restaurant",
+  "searchClearAll": "Clear All",
+  "searchDeliveryFee": "₹{amount} Delivery",
+  "@searchDeliveryFee": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "searchFailed": "Search failed.",
+  "searchFreeDelivery": "Free Delivery",
+  "searchHintHome": "Search \"Burger\", \"Pizza\", \"Fudron\"...",
+  "searchHintQuickDelivery": "Search Quick Delivery deals, dishes...",
+  "searchNoResults": "No results found",
+  "searchNoResultsBody": "We couldn't find any matches for \"{query}\". Try searching for another food item or restaurant.",
+  "@searchNoResultsBody": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchPopularKeywords": "Popular Keywords",
+  "searchRecentSearches": "Recent Searches",
+  "searchResults": "Results",
+  "searchShowingResults": "{count, plural, =1{Showing 1 result for } other{Showing {count} results for }}",
+  "@searchShowingResults": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchTabDishes": "Dishes",
+  "searchTabQuickDelivery": "Quick Delivery",
+  "searchTabRestaurants": "Restaurants",
+  "searchVeg": "Veg",
+  "voiceListening": "Listening...",
+  "voiceOrTapQuickQuery": "Or tap a quick search query:",
+  "voiceProcessing": "Processing...",
+  "voiceRecognized": "Recognized!",
+  "voiceSaySomething": "Say something like \"Burger\", \"Pizza\", or \"KFC\"",
+  "voiceUnavailable": "Voice Search Unavailable",
+  "orderAddOns": "Add-ons",
+  "orderAllConversationThreads": "ALL CONVERSATION THREADS",
+  "orderBillDetailsCaps": "BILL DETAILS",
+  "orderBillTotal": "Bill Total",
+  "orderByPartner": "by {name}",
+  "@orderByPartner": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "orderCall": "Call",
+  "orderCancelledAutomatically": "This order was cancelled automatically",
+  "orderCancelledByRestaurantFull": "The restaurant cancelled this order",
+  "orderCancelledBySupportFull": "Fudron support cancelled this order",
+  "orderCancelledByYouFull": "You cancelled this order",
+  "orderCancelledTitle": "Order cancelled",
+  "orderCardStatusAccepted": "Order Accepted",
+  "orderCardStatusOnTheWay": "On The Way",
+  "orderCardStatusPlaced": "Order Placed",
+  "orderCardStatusPreparing": "Preparing",
+  "orderCardStatusReadyForPickup": "Ready for Pickup",
+  "orderCardStatusRiderAtRestaurant": "Rider at Restaurant",
+  "orderChatWithDeliveryPartner": "Chat with delivery partner",
+  "orderCouldNotCancel": "Could not cancel this order.",
+  "orderCouldNotLoadMoreOrders": "Could not load more orders.",
+  "orderCouldNotLoadOrders": "Could not load your orders.",
+  "orderCouldNotSubmitRating": "Could not submit your rating.",
+  "orderDeliveredLabel": "Order delivered",
+  "orderDeliveryAddressTitle": "Delivery Address",
+  "orderDeliveryDetails": "Delivery Details",
+  "orderDiscountApplied": "Discount Applied",
+  "orderFoodBeingPrepared": "Your food is being prepared",
+  "orderFoodOrder": "Food Order",
+  "orderHelpCaps": "HELP",
+  "orderIdTitle": "Order ID",
+  "orderItemsCount": "{count, plural, =1{1 Item} other{{count} Items}}",
+  "@orderItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "orderItemsOrdered": "Items Ordered",
+  "orderLandmark": "Landmark: {landmark}",
+  "@orderLandmark": {
+    "placeholders": {
+      "landmark": {
+        "type": "String"
+      }
+    }
+  },
+  "orderNumberCaps": "ORDER #{number}",
+  "@orderNumberCaps": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "orderNumberTitle": "Order #{number}",
+  "@orderNumberTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "orderPaidViaMethod": "Paid Via {method}",
+  "@orderPaidViaMethod": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "orderPaidViaOnline": "Paid Via Online",
+  "orderPayCashOnDelivery": "Cash on Delivery",
+  "orderPayOnDeliveryQr": "Pay on delivery (QR)",
+  "orderPayUpiCard": "UPI / Card",
+  "orderPaymentDetails": "Payment Details",
+  "orderPaymentLabel": "Payment",
+  "orderPaymentMethod": "Method",
+  "orderPaymentStatus": "Status",
+  "orderPaymentTime": "Time",
+  "orderPlacedSuccessfully": "Your order was placed successfully.",
+  "orderPlatformFeeWithGst": "Platform fee with GST",
+  "orderQty": "Qty: {quantity}",
+  "@orderQty": {
+    "placeholders": {
+      "quantity": {
+        "type": "int"
+      }
+    }
+  },
+  "orderRatingNew": "New",
+  "orderReasonLabel": "Reason",
+  "orderReasonNotGiven": "No reason was given.",
+  "orderReasonRestaurantNoResponse": "The restaurant did not respond in time, so the order was cancelled.",
+  "orderReasonRestaurantUnable": "The restaurant was unable to accept this order.",
+  "orderRefundAmount": "Refund Amount",
+  "orderRefundLineFailed": "Refund of {amount} failed. Please contact support from Need help.",
+  "@orderRefundLineFailed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderRefundLinePending": "Refund of {amount} is in progress.",
+  "@orderRefundLinePending": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderRefundLineProcessed": "{amount} has been refunded to your original payment method.",
+  "@orderRefundLineProcessed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderRefundLineWillStart": "Refund of {amount} will be started to your original payment method.",
+  "@orderRefundLineWillStart": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderRefundStatus": "Refund Status",
+  "orderRestaurantClosed": "Closed",
+  "orderRestaurantLabel": "Restaurant",
+  "orderRestaurantOpen": "Open",
+  "orderRestaurantPackaging": "Restaurant Packaging",
+  "orderSomethingElse": "Order something else",
+  "orderStatusWithValue": "Order status: {status}",
+  "@orderStatusWithValue": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderSubAwaitingRestaurant": "Waiting for restaurant to confirm.",
+  "orderSubCancelled": "Your order has been cancelled.",
+  "orderSubDelivered": "Your order was delivered successfully.",
+  "orderSubPreparing": "The restaurant is preparing your food.",
+  "orderSubProcessing": "We are processing your order.",
+  "orderSubRefundInitiated": "Refund has been initiated.",
+  "orderSubRefundProcessed": "Refund has been processed.",
+  "orderSubRiderOnTheWay": "Rider is on the way to your location.",
+  "orderSupport": "Support",
+  "orderSupportConversation": "Support conversation",
+  "orderTotalLabel": "Order total",
+  "orderTransactionId": "Transaction ID",
+  "orderViewMenu": "View menu",
+  "orderViewOrderDetails": "View order details",
+  "orderWaitingForRestaurantConfirmation": "Waiting for restaurant confirmation...",
+  "orderWasCancelled": "This order was cancelled",
+  "orderYourOrderCaps": "YOUR ORDER",
+  "paymentStatusFailed": "Failed",
+  "paymentStatusPaid": "Paid",
+  "paymentStatusPending": "Pending",
+  "paymentStatusRefunded": "Refunded",
+  "trackingAddress": "Address",
+  "trackingCallRestaurant": "Call restaurant",
+  "trackingCallDeliveryPartner": "Call delivery partner",
+  "trackingCancelOrder": "Cancel order",
+  "trackingCancelOrderQuestion": "Cancel order?",
+  "trackingContact": "Contact",
+  "trackingCouldNotLoadDetails": "Could not load tracking details.",
+  "trackingCouldNotLoadOrder": "Could not load your order.",
+  "trackingCouldNotOpenDialer": "Could not open the dialer.",
+  "trackingCouponCode": "Code {code}",
+  "@trackingCouponCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingDeliveryDetails": "Delivery details",
+  "trackingDeliveryOtp": "DELIVERY OTP",
+  "trackingDeliveryPartnerFallback": "Delivery partner",
+  "trackingDeliveryPartnerTitle": "Delivery Partner",
+  "trackingExpandMap": "Expand Map",
+  "trackingKeepOrder": "Keep order",
+  "trackingLiveTrackingActive": "Live tracking active",
+  "trackingLocatingRider": "Locating your rider",
+  "trackingOnTheWayToAddress": "On the way to your delivery address",
+  "trackingOrderCancelled": "Order cancelled.",
+  "trackingOrderDeliveredEnjoy": "🎉 Order Delivered! Enjoy your meal.",
+  "trackingOrderStatus": "Order status",
+  "trackingOrderSummary": "Order summary",
+  "trackingPaidVia": "Paid via {method}",
+  "@trackingPaidVia": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingRatingsCount": "{count} ratings",
+  "@trackingRatingsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trackingReasonOptional": "Reason (optional)",
+  "trackingRecenterOnRoute": "Recenter on route",
+  "trackingSafetyNote": "Your order is protected with Fudron delivery safety.",
+  "trackingShareMyOrder": "My Fudron order",
+  "trackingShareMyOrderFrom": "My Fudron order from {restaurant}",
+  "@trackingShareMyOrderFrom": {
+    "placeholders": {
+      "restaurant": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingShareOrderId": "Order {id}",
+  "@trackingShareOrderId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingShareOtpWithPartner": "Share this code with your delivery partner",
+  "trackingShareStatus": "Status: {status}",
+  "@trackingShareStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingTotalPaid": "Total paid",
+  "trackingTrackingDeliveryPartner": "Tracking Delivery Partner",
+  "trackingWaitingForDeliveryPartner": "Waiting for delivery partner",
+  "trackingYourAddress": "Your address",
+  "trackingYourOrder": "Your order",
+  "trackingZoomIn": "Zoom in",
+  "trackingZoomOut": "Zoom out",
+  "foodInvalidLink": "Invalid product link.",
+  "foodUnableToLoad": "Unable to load product. Link may be expired.",
+  "foodDishUnavailable": "This dish is currently unavailable.",
+  "foodProductNotFound": "Product Not Found",
+  "restaurantGoToHome": "GO TO HOME",
+  "restaurantInvalidLink": "Invalid restaurant link.",
+  "restaurantUnableToLoad": "Unable to load restaurant. Link may be expired.",
+  "restaurantUnavailable": "This restaurant is currently unavailable.",
+  "restaurantNotFound": "Restaurant Not Found",
+  "foodKcal": "{count} Kcal",
+  "@foodKcal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "foodServingSize": "Serving Size",
+  "foodCustomizeYourOrder": "Customize your order",
+  "foodBestseller": "Bestseller",
+  "foodSpicy": "Spicy",
+  "foodPercentDiscount": "{percent}% Discount",
+  "@foodPercentDiscount": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "foodPercentOff": "{percent}% OFF",
+  "@foodPercentOff": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "foodQuantity": "Quantity",
+  "foodPriceEach": "{price} each",
+  "@foodPriceEach": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "foodCookingInstructions": "Cooking instructions",
+  "foodCookingInstructionsSubtitle": "Allergies or preferences for the restaurant",
+  "foodCookingInstructionsHint": "e.g. Less spicy, no onions",
+  "foodChooseASize": "Choose a size",
+  "foodAddExtrasLower": "Add extras",
+  "foodAddItemAmount": "Add item • {amount}",
+  "@foodAddItemAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "foodRequiredLabel": "Required",
+  "store99PopularCuisines": "Popular Cuisines",
+  "store99QuickDelivery": "Quick Delivery",
+  "store99TrendingDishesNearYou": "Trending dishes near you",
+  "store99BigSavingsTopBrands": "Big Savings with Top Brands",
+  "store99ExploreMeals": "Explore ₹99 Meals",
+  "store99QuickDeliveryCaps": "QUICK DELIVERY",
+  "store99MealsAt99": "Meals at ₹99",
+  "store99HeroSubtitle": "Delicious picks, delivered fast",
+  "store99SearchHint": "Search for 'quick delivery' meals...",
+  "store99AllCuisines": "All Cuisines",
+  "store99AllBrands": "All Brands",
+  "store99NoDeals": "No Quick Delivery deals available right now.",
+  "store99CheckBackSoon": "Check back soon for delicious meals at ₹99 or less.",
+  "store99RestaurantFallback": "Restaurant",
+  "restaurantFailedToLoadMenu": "Failed to load menu",
+  "restaurantFailedToLoadRestaurantMenu": "Failed to load restaurant menu.",
+  "store99FailedToLoad": "Failed to load 99 Store products. Please try again.",
+  "store99FailedToFilter": "Failed to filter by cuisine.",
+  "payLaterCouldNotLoad": "Could not load Pay Later details.",
+  "walletFailedToLoad": "Failed to load wallet information. Please check your connection.",
+  "walletEnterAmountBetween": "Enter an amount between ₹10 and ₹50,000.",
+  "payLaterDueCleared": "Pay Later due cleared from your wallet.",
+  "payLaterCouldNotStartRepayment": "Could not start repayment.",
+  "payLaterNotEligibleYet": "Not eligible yet",
+  "payLaterNotEligibleBody": "Pay Later unlocks automatically once you have 3 delivered orders with a clean payment history.",
+  "payLaterAmountDue": "Amount due",
+  "payLaterCreditLimit": "Credit limit",
+  "payLaterAvailableLabel": "Available",
+  "payLaterDueMustBeCleared": "Your due must be cleared before placing any new order.",
+  "payLaterPayFromWallet": "Pay from Fudron Wallet",
+  "payLaterPayOnline": "Pay Online (UPI / Card)",
+  "payLaterNoOutstandingDue": "You have no outstanding due. Choose Pay Later at checkout to order on credit, up to your limit.",
+  "walletRefresh": "Refresh Wallet",
+  "walletTransactionHistory": "Transaction History",
+  "walletItemsCount": "{count} Items",
+  "@walletItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "walletTotalCashbackEarned": "Total cashback earned",
+  "walletTotalRefunded": "Total refunded",
+  "walletAvailableBalance": "Available Balance",
+  "walletIncludesCashback": "Includes {amount} referral earnings",
+  "@walletIncludesCashback": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletAddMoneyToWalletCaps": "ADD MONEY TO WALLET",
+  "walletBenefitInstantRefunds": "Instant Refunds",
+  "walletBenefitInstantRefundsDesc": "Direct to wallet",
+  "walletBenefitOneClickPay": "1-Click Pay",
+  "walletBenefitOneClickPayDesc": "Zero payment failures",
+  "walletBenefitSafe": "100% Safe",
+  "walletBenefitSafeDesc": "Razorpay protected",
+  "walletBenefitNoExpiry": "No Expiry",
+  "walletBenefitNoExpiryDesc": "Cashback rewards",
+  "walletWhyUse": "Why use Fudron Wallet?",
+  "walletFilterAllHistory": "All History",
+  "walletFilterCreditsCashback": "Credits & Cashback",
+  "walletFilterRefundHistory": "Refund History",
+  "walletRecent": "Recent",
+  "walletNoTransactions": "No transactions found",
+  "walletNoCredits": "No credits or cashback transactions yet",
+  "walletNoRefunds": "No refund history found",
+  "walletEmptySubtitle": "Your future transactions, cashback rewards & order refunds will appear here.",
+  "walletUnableToLoad": "Unable to Load Wallet",
+  "walletRetryCaps": "RETRY",
+  "walletAddMoneyTitle": "Add Money to Fudron Wallet",
+  "walletTopUpSubtitle": "Top up instantly using UPI, Cards, or NetBanking",
+  "walletEnterAmount": "Enter Amount",
+  "walletAmountRange": "Between {min} and {max}",
+  "@walletAmountRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "walletRecommendedAmounts": "Recommended Amounts",
+  "walletProceedToPay": "PROCEED TO PAY {amount}",
+  "@walletProceedToPay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletStatusCompleted": "COMPLETED",
+  "walletStatusSuccess": "SUCCESS",
+  "walletStatusPending": "PENDING",
+  "walletStatusProcessing": "PROCESSING",
+  "walletStatusProcessed": "PROCESSED",
+  "walletStatusFailed": "FAILED",
+  "walletStatusCancelled": "CANCELLED",
+  "walletStatusRefunded": "REFUNDED",
+  "referralEarnedAmount": "Earned {amount}",
+  "@referralEarnedAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "referralStatusCredited": "Credited",
+  "referralStatusRejected": "Rejected",
+  "referralStatusWaiting": "Waiting for order",
+  "referralTitle": "Refer & earn",
+  "referralInviteHeadline": "Invite a friend, earn {amount}",
+  "@referralInviteHeadline": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "referralEarnWhenFriendOrders": "Earn {amount} when your friend completes their first order!",
+  "@referralEarnWhenFriendOrders": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "referralTotalEarned": "Earned: {amount}",
+  "@referralTotalEarned": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "referralCount": "{count} referrals",
+  "@referralCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "referralPrinterLabel": "fudron\nrewards",
+  "referralTapToCreate": "TAP TO CREATE",
+  "referralInvitedFriends": "Invited Friends",
+  "referralError": "Error: {error}",
+  "@referralError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "referralShareWithLink": "Join me on Fudron and get {reward} off on your first order! {link}",
+  "@referralShareWithLink": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "referralShareWithCode": "Join Fudron as a user. Use my referral code: {code}",
+  "@referralShareWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "referralEarnOnEvery": "Earn {amount} on every referral",
+  "@referralEarnOnEvery": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "referralEarnCreditsSubtitle": "Earn credits when your friend completes their first order!",
+  "referralCodeCopied": "Code {code} copied!",
+  "@referralCodeCopied": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "referralCopyCode": "Copy code: {code}",
+  "@referralCopyCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "referralYouAndFriendEarn": "You earn {amount} & your friend gets\n{friendAmount} on successful referral",
+  "@referralYouAndFriendEarn": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "friendAmount": {
+        "type": "String"
+      }
+    }
+  },
+  "referralTicketLabel": "TICKET",
+  "referralYouAndFriendGet": "YOU & YOUR FRIEND GET",
+  "referralOnFirstOrder": "On 1st successful order",
+  "referralCodeLabel": "REFERRAL CODE",
+  "referralShareYourTicket": "SHARE YOUR TICKET",
+  "supportCalling": "Calling {phone}...",
+  "@supportCalling": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "supportOpeningMail": "Opening mail to {email}...",
+  "@supportOpeningMail": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "supportClose": "Close",
+  "supportPhone": "Phone",
+  "supportEmail": "Email",
+  "supportThankYou": "Thank you for choosing Fudron!",
+  "editProfilePhotoSelected": "Profile photo selected! Tap \"Save Changes\" to apply.",
+  "editProfileCameraError": "Could not access camera/gallery: {error}",
+  "@editProfileCameraError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "editProfileChangePhotoTitle": "Change Profile Photo 📷",
+  "editProfileTakePhoto": "Take a Photo",
+  "editProfileTakePhotoSubtitle": "Use camera to capture photo",
+  "editProfileChooseGallery": "Choose from Gallery",
+  "editProfileChooseGallerySubtitle": "Select photo from your gallery",
+  "editProfileEditNameTitle": "Edit Full Name ✏️",
+  "editProfileFullName": "Full Name",
+  "editProfileNameHint": "Enter your full name",
+  "editProfileUpdateName": "Update Name",
+  "editProfileEditEmailTitle": "Edit Email Address ✉️",
+  "editProfileEmailAddress": "Email Address",
+  "editProfileUpdateEmail": "Update Email",
+  "editProfileEditPhoneTitle": "Edit Phone Number 📞",
+  "editProfileMobileNumber": "Mobile Number",
+  "editProfilePhoneHint": "10-digit mobile number",
+  "editProfileUpdatePhone": "Update Phone",
+  "editProfileUploadPhotoError": "Could not upload your photo: {error}",
+  "@editProfileUploadPhotoError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "editProfileSaveError": "Could not save your profile. Please try again.",
+  "editProfileSaveSuccess": "Profile information updated successfully! 🎉",
+  "editProfileNotAdded": "Not added",
+  "editProfileSubtitle": "Update your profile information",
+  "editProfileChangePhoto": "Change Profile Photo",
+  "editProfilePhotoFormats": "JPG, PNG or WEBP. Max size 2MB",
+  "editProfilePersonalInfo": "Personal Information",
+  "editProfileDateOfBirth": "Date of Birth",
+  "editProfileAddress": "Address",
+  "editProfileHomeAddress": "Home Address",
+  "editProfileAddWorkAddress": "Add Work Address (Optional)",
+  "editProfileAddWorkAddressSubtitle": "Add your work address for better delivery",
+  "editProfileSaveChanges": "Save Changes",
+  "editProfileVerified": "Verified",
+  "helpDialerError": "Could not launch dialer for {phone}",
+  "@helpDialerError": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "helpEmailClientError": "Could not open email client for {email}",
+  "@helpEmailClientError": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "helpGotIt": "Got It",
+  "helpQuickHelp": "Quick Help",
+  "helpContactUs": "Contact Us",
+  "helpAlwaysHere": "We're always here to help you.",
+  "helpHeroLine1": "We're here to",
+  "helpHeroLine2": "help you!",
+  "helpHeroSubtitle": "Facing an issue? Our support team is ready to assist you.",
+  "helpFaqsTitle": "FAQs",
+  "helpFaqsSubtitle": "Find answers to common questions",
+  "helpOrderIssuesTitle": "Order Issues",
+  "helpOrderIssuesSubtitle": "Help with your orders and tracking",
+  "helpRefundTitle": "Refund & Payments",
+  "helpRefundSubtitle": "Queries about refunds and payments",
+  "helpReportTitle": "Report a Problem",
+  "helpReportSubtitle": "Let us know if something went wrong",
+  "helpCallUs": "Call Us",
+  "helpCallUsSubtitle": "Speak with our support team",
+  "helpEmailUs": "Email Us",
+  "helpEmailUsSubtitle": "We reply as soon as possible",
+  "helpLiveChat": "Live Chat",
+  "helpLiveChatSubtitle": "Chat with our support team",
+  "helpLiveChatHours": "Available 9AM - 9PM",
+  "privacyCopyright": "© {year} Fudron. All rights reserved.",
+  "@privacyCopyright": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "privacyFooter": "Your privacy is our priority.",
+  "privacyHeroLine1": "Your Privacy\n",
+  "privacyHeroLine2": "Matters",
+  "privacyHeroSubtitle": "At Fudron, we are committed to protecting your personal information and ensuring a safe and secure experience.",
+  "termsTitle": "Terms and Conditions",
+  "termsFooterAgree": "By using Fudron, you agree to these Terms and Conditions.",
+  "termsHeroLine1": "Terms &\n",
+  "termsHeroLine2": "Conditions",
+  "termsHeroIntroPrefix": "Please read these terms carefully before using the ",
+  "termsHeroIntroSuffix": " app.",
+  "termsNeedHelp": "Need Help?",
+  "termsNeedHelpSubtitle": "If you have any questions, feel free to contact us.",
+  "orderDeliveredByPrefix": "Delivered by ",
+  "orderDeliveredContactPartner": "Contact Delivery Partner",
+  "orderDeliveredEarnRewards": "Earn Rewards",
+  "orderDeliveredEarnUpTo": "Earn Up to {amount}",
+  "@orderDeliveredEarnUpTo": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "₹100"
+      }
+    }
+  },
+  "orderDeliveredFudronSafety": "Fudron delivery safety.",
+  "orderDeliveredHowWasDelivery": "How was your delivery experience?",
+  "orderDeliveredHowWasFood": "How was the food?",
+  "orderDeliveredItemsCount": "{count, plural, =1{1 Item} other{{count} Items}}",
+  "@orderDeliveredItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "orderDeliveredNotDelivered": "Order not delivered?",
+  "orderDeliveredOrderSummary": "ORDER SUMMARY",
+  "orderDeliveredProtectedWith": "Your order is protected with\n",
+  "orderDeliveredRateBoth": "Please rate both the food and the delivery.",
+  "orderDeliveredRateFood": "Please rate your food.",
+  "orderDeliveredReferFriends": "Refer Friends &",
+  "orderDeliveredReferNow": "Refer Now",
+  "orderDeliveredSubmitRating": "Submit rating",
+  "orderDeliveredThanksForRating": "Thank you for your rating!",
+  "orderDeliveredTo": "Delivered to {name}",
+  "@orderDeliveredTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "orderDetailsCancelCaps": "CANCEL",
+  "orderDetailsCancelConfirm": "Are you sure you want to cancel this order?",
+  "orderDetailsCancelOrderCaps": "CANCEL ORDER",
+  "orderDetailsCancelReasonLabel": "Reason for cancellation (optional)",
+  "orderDetailsCancelTitle": "Cancel Order",
+  "orderDetailsCancelledSuccess": "Order cancelled successfully.",
+  "orderDetailsCouldNotLoad": "Could not load order details.",
+  "orderDetailsKeepOrder": "NO, KEEP ORDER",
+  "orderDetailsTrackLive": "TRACK LIVE",
+  "ordersListContactSupport": "Contact Support",
+  "ordersListFilterTitle": "Filter Orders 🔍",
+  "ordersListNeedHelpSubtitle": "For any issue with your order, contact our support team.",
+  "ordersListNoActive": "No Active Orders",
+  "ordersListNoActiveSubtitle": "Your active food orders will appear here.",
+  "ordersListNoPast": "No Past Orders",
+  "ordersListNoPastSubtitle": "You have no past completed or cancelled orders.",
+  "ordersListRateCta": "Rate your food & delivery experience",
+  "ordersListThanksForRating": "Thanks for rating your order!",
+  "rateOrderDeliveryCommentHint": "Add a comment about the delivery (optional)",
+  "rateOrderFoodCommentHint": "Add a comment about the food (optional)",
+  "rateOrderFoodRating": "Food Rating",
+  "rateOrderItemCommentHint": "Comment on this item (optional)",
+  "rateOrderPartnerRating": "Delivery Partner Rating",
+  "rateOrderRateBoth": "Please rate both the food and the delivery partner.",
+  "rateOrderRateItems": "Rate Items",
+  "rateOrderSubmit": "Submit Rating",
+  "rateOrderTitle": "Rate Your Order",
+  "reviewsTitle": "Ratings & Reviews",
+  "reviewsNoRatingsYet": "No ratings yet",
+  "reviewsRatingsCount": "{count, plural, =1{{count} rating} other{{count} ratings}}",
+  "@reviewsRatingsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewsYourReviews": "Your reviews",
+  "reviewsNoneYet": "You have not reviewed this restaurant yet. Rate it after your next order.",
+  "restaurantMenuUnavailable": "Restaurant unavailable",
+  "restaurantMenuLocation": "Restaurant location",
+  "restaurantMenuNew": "New",
+  "restaurantMenuFeatured": "Featured",
+  "restaurantMenuClosedBrowseNote": "You can browse the menu; ordering opens when it reopens.",
+  "restaurantMenuSearchHint": "Search for dishes in {name}",
+  "@restaurantMenuSearchHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "restaurantMenuVeg": "Veg",
+  "restaurantMenuNonVeg": "Non-Veg",
+  "restaurantMenuNoDishesMatch": "No dishes match your filters.",
+  "restaurantMenuItemsCount": "{count, plural, =1{{count} items} other{{count} items}}",
+  "@restaurantMenuItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "restaurantMenuButton": "MENU",
+  "restaurantMenuCategories": "Menu Categories",
+  "profileScreenThemeLight": "Light",
+  "profileScreenThemeDark": "Dark",
+  "profileScreenThemeSystem": "System",
+  "profileScreenUserFallback": "User",
+  "profileScreenShareInviteText": "Check out {appName} app for delicious food delivery: {url}",
+  "@profileScreenShareInviteText": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      },
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "profileScreenInviteCopied": "App invite link copied to clipboard! 🚀",
+  "profileScreenDeleteAccountFailed": "Could not delete account. Please try again.",
+  "profileScreenSavedAddressesTitle": "Saved Addresses 📍",
+  "profileScreenNoSavedAddresses": "No saved addresses yet",
+  "profileScreenDefaultBadge": "DEFAULT",
+  "profileScreenAddNewAddress": "Add New Address",
+  "profileScreenDeleteAddressFailed": "Could not delete this address. Please try again.",
+  "profileScreenAvailableCoupons": "Available Coupons 🏷️",
+  "profileScreenCouponCopied": "Coupon code {code} copied!",
+  "@profileScreenCouponCopied": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "profileScreenSelectThemeAppearance": "Select Theme Appearance 🎨",
+  "profileScreenLightMode": "Light Mode",
+  "profileScreenDarkMode": "Dark Mode",
+  "profileScreenSystemDefault": "System Default",
+  "profileScreenAppThemeTitle": "App Theme 🎨",
+  "reviewsLoadMore": "Load more reviews",
+  "reviewsEmpty": "No reviews yet",
+  "reviewsEmptyHint": "Reviews from customers who ordered here will show up here.",
+  "reviewsLoadError": "Could not load reviews",
+  "reviewsLoadErrorHint": "Check your connection and try again.",
+  "chatOrderTitle": "Order chat",
+  "chatWithRestaurant": "Chat with restaurant",
+  "chatWithName": "Chat with {name}",
+  "@chatWithName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatEmptyBodyRestaurant": "Messages you send here go only to the restaurant for this order.",
+  "chatEmptyBodyPartner": "Messages you send here go only to your delivery partner for this order.",
+  "chatOrderSubtitle": "Order #{number} · Restaurant & delivery partner",
+  "@chatOrderSubtitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "chatOrderSubtitleRestaurant": "Order #{number} · Restaurant",
+  "@chatOrderSubtitleRestaurant": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "chatOrderSubtitlePartner": "Order #{number} · Delivery partner",
+  "@chatOrderSubtitlePartner": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "chatConnecting": "Connecting…",
+  "chatOnline": "Live",
+  "chatReconnecting": "Offline · reconnecting…",
+  "chatEmptyTitle": "Say hi 👋",
+  "chatEmptyBody": "Messages you send here reach the restaurant and your delivery partner for this order.",
+  "chatClosedNote": "Chat closed · this order is no longer active",
+  "chatNotSentRetry": "Not sent · Tap to retry",
+  "chatSending": "Sending…",
+  "chatSenderRestaurant": "Restaurant",
+  "chatSenderDriver": "Delivery partner",
+  "chatNoAccess": "You don't have access to this chat.",
+  "chatLoadFailed": "Couldn't load messages",
+  "chatToday": "Today",
+  "chatYesterday": "Yesterday",
+  "chatSend": "Send",
+  "chatOpen": "Chat",
+  "chatUnreadBadge": "{count, plural, =1{1 unread message} other{{count} unread messages}}",
+  "@chatUnreadBadge": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatMessagesCount": "{count, plural, =1{1 message} other{{count} messages}}",
+  "@chatMessagesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatHistoryHint": "Messages are kept for 7 days",
+  "chatTypeMessage": "Type a message",
+  "chatCompletedReadOnly": "Order completed — messages are read-only",
+  "cmsNoContent": "No content available at the moment.",
+  "referralCodeShort": "Code: {code}",
+  "@referralCodeShort": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "referralShareEarnAmount": "Share & earn {amount}",
+  "@referralShareEarnAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "referralShareEarn": "Share & earn rewards",
+  "referralInviteHeadlineNoAmount": "Invite a friend, earn rewards",
+  "referralYouGet": "YOU GET",
+  "referralFriendGets": "Your friend gets {amount} on 1st order",
+  "@referralFriendGets": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  }
+}

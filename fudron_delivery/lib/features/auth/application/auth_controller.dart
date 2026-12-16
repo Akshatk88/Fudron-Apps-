@@ -1,0 +1,214 @@
+import 'dart:async';
+
+import 'package:dio/dio.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../../core/error/result.dart';
+import '../../../core/network/auth_event_bus.dart';
+import '../../../core/services/fcm_service.dart';
+import '../../../core/services/socket_service.dart';
+import '../../../core/storage/token_storage.dart';
+import '../../settings/application/business_settings_controller.dart';
+import '../data/auth_repository.dart';
+import '../data/models/auth_verify_result.dart';
+import '../data/models/delivery_partner.dart';
+import 'auth_state.dart';
+
+/// Shown when a new number verifies while rider self registration is off — the
+/// same text the server's 403 on `POST /food/delivery/register` carries.
+const signUpClosedMessage =
+    'Delivery partner sign-up is closed right now. Please contact Fudron to '
+    'join as a delivery partner.';
+
+class AuthController extends Notifier<AuthState> {
+  late final AuthRepository _repository;
+  late final TokenStorage _tokenStorage;
+  StreamSubscription<void>? _forceLogoutSub;
+
+  @override
+  AuthState build() {
+    _repository = ref.read(authRepositoryProvider);
+    _tokenStorage = ref.read(tokenStorageProvider);
+
+    _forceLogoutSub = ref.read(authEventBusProvider).onForceLogout.listen((_) {
+      ref.read(socketServiceProvider).disconnect();
+      state = const AuthUnauthenticated();
+    });
+    ref.onDispose(() => _forceLogoutSub?.cancel());
+
+    Future.microtask(checkAuthStatus);
+    return const AuthInitial();
+  }
+
+  Future<void> checkAuthStatus() async {
+    final hasToken = await _tokenStorage.hasAccessToken();
+    if (!hasToken) {
+      state = const AuthUnauthenticated();
+      return;
+    }
+    state = const AuthLoading();
+    final result = await _repository.getMe();
+    result.when(
+      success: (user) => _applyPartnerStatus(user),
+      failure: (_) => state = const AuthUnauthenticated(),
+    );
+  }
+
+  void _applyPartnerStatus(DeliveryPartner user) {
+    if (user.isApproved) {
+      state = AuthAuthenticated(user);
+      _connectRealtime(user);
+    } else {
+      state = AuthPendingApproval(
+        isRejected: user.isRejected,
+        rejectionReason: user.rejectionReason,
+      );
+    }
+  }
+
+  Future<void> _connectRealtime(DeliveryPartner user) async {
+    final accessToken = await _tokenStorage.getAccessToken();
+    if (accessToken == null || accessToken.isEmpty) return;
+    ref
+        .read(socketServiceProvider)
+        .connect(accessToken: accessToken, partnerId: user.id);
+    ref.read(fcmServiceProvider).registerToken();
+  }
+
+  Future<Result<String, AppError>> requestOtp(String phone) {
+    return _repository.requestOtp(phone);
+  }
+
+  Future<AuthState> verifyOtp({
+    required String phone,
+    required String otp,
+  }) async {
+    final fcmToken = await _tokenStorage.getFcmToken();
+    final result = await _repository.verifyOtp(
+      phone: phone,
+      otp: otp,
+      fcmToken: fcmToken,
+    );
+    return _applyVerifyResult(phone, result);
+  }
+
+  /// Firebase Phone Authentication: [idToken] is the Firebase ID token of the
+  /// verified number.
+  Future<AuthState> firebaseLogin({
+    required String phone,
+    required String idToken,
+  }) async {
+    final fcmToken = await _tokenStorage.getFcmToken();
+    final result = await _repository.firebaseLogin(
+      idToken: idToken,
+      fcmToken: fcmToken,
+    );
+    return _applyVerifyResult(phone, result);
+  }
+
+  Future<AuthState> _applyVerifyResult(
+    String phone,
+    Result<AuthVerifyResult, AppError> result,
+  ) async {
+    // A new number goes to the sign-up form only while riders may sign up
+    // themselves.
+    final needsRegistration = result.maybeWhen(
+      success: (verifyResult) => verifyResult.needsRegistration,
+      orElse: () => false,
+    );
+    if (needsRegistration) {
+      try {
+        await ref
+            .read(businessSettingsControllerProvider.notifier)
+            .load()
+            .timeout(const Duration(seconds: 5));
+      } catch (_) {}
+      if (!ref.read(businessSettingsControllerProvider).selfRegistration) {
+        state = const AuthUnauthenticated();
+        return const AuthFailure(signUpClosedMessage);
+      }
+    }
+    return result.when(
+      success: (verifyResult) {
+        if (verifyResult.needsRegistration) {
+          state = AuthNeedsRegistration(verifyResult.phone ?? phone);
+        } else if (verifyResult.isLoggedIn && verifyResult.user != null) {
+          _applyPartnerStatus(verifyResult.user!);
+        } else if (verifyResult.pendingApproval) {
+          state = AuthPendingApproval(
+            isRejected: verifyResult.isRejected,
+            rejectionReason: verifyResult.rejectionReason,
+            message: verifyResult.message,
+            phone: verifyResult.phone ?? phone,
+            partnerId: verifyResult.partnerId,
+            rejectedAt: verifyResult.rejectedAt,
+            rejectedSnapshot: verifyResult.rejectedSnapshot,
+          );
+        } else {
+          state = const AuthUnauthenticated();
+        }
+        return state;
+      },
+      failure: (error) {
+        return AuthFailure(error.message);
+      },
+    );
+  }
+
+  /// Rejected rider picks "Edit existing" ([editExisting]) or "Create new"
+  /// onboarding: back to the sign-up form for the same number.
+  void reapply(String phone, {required bool editExisting}) {
+    final current = state;
+    final pending = current is AuthPendingApproval ? current : null;
+    state = AuthNeedsRegistration(
+      phone,
+      submissionType: editExisting
+          ? SubmissionType.editExisting
+          : SubmissionType.newOnboarding,
+      partnerId: pending?.partnerId,
+      prefill: editExisting ? pending?.rejectedSnapshot : null,
+      rejection: pending,
+    );
+  }
+
+  /// Back from the re-apply form to the rejected screen.
+  bool backToRejected() {
+    final current = state;
+    final rejection = current is AuthNeedsRegistration
+        ? current.rejection
+        : null;
+    if (rejection == null) return false;
+    state = rejection;
+    return true;
+  }
+
+  Future<Result<void, AppError>> register(FormData formData) async {
+    final current = state;
+    final phone = current is AuthNeedsRegistration ? current.phone : null;
+    final result = await _repository.register(formData);
+    return result.when(
+      success: (_) {
+        state = AuthPendingApproval(isRejected: false, phone: phone);
+        return const Result.success(null);
+      },
+      failure: (error) => Result.failure(error),
+    );
+  }
+
+  void resetToUnauthenticated() {
+    ref.read(socketServiceProvider).disconnect();
+    state = const AuthUnauthenticated();
+  }
+
+  Future<void> logout() async {
+    state = const AuthLoading();
+    ref.read(socketServiceProvider).disconnect();
+    await ref.read(fcmServiceProvider).removeToken();
+    await _repository.logout();
+    state = const AuthUnauthenticated();
+  }
+}
+
+final authControllerProvider = NotifierProvider<AuthController, AuthState>(
+  AuthController.new,
+);
