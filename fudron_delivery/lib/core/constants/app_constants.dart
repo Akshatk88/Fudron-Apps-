@@ -38,34 +38,14 @@ class AppConstants {
     return '$apiHost$path';
   }
 
-  static String firbaseApiKey = (Platform.isAndroid)
-      ? "AIzaSyDX7ZboJcFIBthWSswhFAvHVxu2Q19Dc60"
-      : "ios firebase api key";
-
-  static String firebaseAppId = (Platform.isAndroid)
-      ? "1:94415701679:android:3bb24f735ec01f6eb9f65a"
-      : "ios firebase app id";
-
-  static String firebasemessagingSenderId = (Platform.isAndroid)
-      ? "94415701679"
-      : "ios firebase sender id";
-
-  static String firebaseProjectId = (Platform.isAndroid)
-      ? "fudron-4cf94"
-      : "ios firebase project id";
-
   static String mapKey = (Platform.isAndroid)
       ? 'AIzaSyA48FGfEB-dJoj0ur--ee7MzwK0SxOzi80'
       : 'your ios map key';
-
-  static const String stripPublishKey = '';
 
   static List<LocaleLanguageList> languageList = [
     LocaleLanguageList(name: 'English', lang: 'en'),
   ];
 
   static String packageName = 'com.delivery.fudron';
-  static String signKey = '';
-
   static const String fontFamily = 'Latin';
 }
